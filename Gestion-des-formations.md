@@ -8,4 +8,4 @@ tests
 
 - Une formation doit etre unique
 - Une formation ne peut etre visible que si une session en rapport avec la formation existe
--un clic sur unr formation doit afficher les sessions disponibles
+- Un clic sur une formation doit afficher les sessions disponibles
