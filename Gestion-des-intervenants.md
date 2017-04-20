@@ -3,7 +3,8 @@
 * A chaque connection, ils doivent être identifiés comme intervenants,
 * Une fois connectées, ils ont une vue sur les formations qu’ils dispensent,
 * Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir
-En tant qu’admin, ils peuvent :
+
+**En tant qu’admin, ils peuvent :**
 1. Contrôler la liste des stagiaires
 2. Modifier les données stagiaires
 3. Supprimer un stagiaire
