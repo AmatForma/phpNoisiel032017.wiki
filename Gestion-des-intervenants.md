@@ -1,8 +1,10 @@
 **Expérience User**
 * Chaque intervenant doit avoir une entrée nominative sur le site,
 * A chaque connection, ils doivent être identifiés comme intervenants,
-* Une fois connectées, ils ont une vue sur les modules de formations qu’ils dispensent,
-* Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir
+* Une fois connectés, ils ont une vue d'ensemble de toutes les formations,
+* En cliquant sur une formation, ils ont une vue sur les modules de formations qu’ils dispensent,
+* En regard de chaque module, le nom de l'intervenant apparaît,
+* Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir.
 
 **En tant qu’admin, ils peuvent :**
 1. Contrôler la liste des stagiaires
