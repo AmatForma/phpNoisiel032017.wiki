@@ -3,7 +3,7 @@
 * En tant qu'admin, je peux créer des formations avec descriptif
 * En tant qu'admin , je peux modifier des formations
 * En tant qu'admin , je peux supprimer des formations
-         Si bien que l'admin peux gérer le contenu des formations
+         </br>Si bien que l'admin peux gérer le contenu des formations
 
 
 **tests fonctionnels**
