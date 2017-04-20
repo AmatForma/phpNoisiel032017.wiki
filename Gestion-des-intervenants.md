@@ -9,7 +9,7 @@
 2. Modifier les données stagiaires
 3. Supprimer un stagiaire
 4. Proposer une nouvelle formation,
-5. Indiquer l’avancée des formations où ils interviennent
+5. Indiquer l’avancée des modules de formations où ils interviennent
 
 **Tests fonctionnels**
 * Chaque intervenant doit être unique,
