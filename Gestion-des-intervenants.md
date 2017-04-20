@@ -1,0 +1,15 @@
+Expérience User
+—	Chaque intervenant doit avoir une entrée nominative sur le site,
+—	A chaque connection, ils doivent être identifiés comme intervenants,
+—	Une fois connectées, ils ont une vue sur les formations qu’ils dispensent,
+—	Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir
+—	En tant qu’admin, ils peuvent :
+o	Contrôler la liste des stagiaires
+o	Modifier les données stagiaires
+o	Supprimer un stagiaire
+o	Proposer une nouvelle formation,
+o	Indiquer l’avancée des formations où ils interviennent
+Tests fonctionnels
+—	Chaque intervenant doit être unique,
+—	Une formation peut être affectée à plusieurs intervenants,
+—	Chaque module de formation ne peut être lié qu’à un seul intervenant,
