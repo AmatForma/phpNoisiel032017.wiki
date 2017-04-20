@@ -7,13 +7,15 @@
 * Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir.
 
 **En tant qu’admin, ils peuvent :**
-1. Contrôler la liste des stagiaires
-2. Modifier les données stagiaires
-3. Supprimer un stagiaire
+1. Contrôler la liste des stagiaires,
+2. Modifier les données stagiaires,
+3. Supprimer un stagiaire,
 4. Proposer un nouveau module de formation,
-5. Indiquer l’avancée des modules de formations où ils interviennent
+5. Indiquer l’avancée des modules de formations où ils interviennent,
+6. Envoyer un e-mail à un stagiaire,
+7. Envoyer des messages aux stagiaires des cours qu'ils dispensent.
 
 **Tests fonctionnels**
 * Chaque intervenant doit être unique,
 * Une formation peut être affectée à plusieurs intervenants,
-* Chaque module de formation ne peut être lié qu’à un seul intervenant,
+* Chaque module de formation ne peut être lié qu’à un seul intervenant.
