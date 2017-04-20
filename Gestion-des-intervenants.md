@@ -10,7 +10,7 @@
 1. Contrôler la liste des stagiaires
 2. Modifier les données stagiaires
 3. Supprimer un stagiaire
-4. Proposer une nouvelle formation,
+4. Proposer un nouveau module de formation,
 5. Indiquer l’avancée des modules de formations où ils interviennent
 
 **Tests fonctionnels**
