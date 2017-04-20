@@ -5,5 +5,5 @@ L utilisateur va être redirige vers une page différente en fonction de son sta
 
 **Tests fonctionnels**
 <br>
--Un menu pour User 
--Un menu pour Admin
+* -Un menu pour User 
+* -Un menu pour Admin
