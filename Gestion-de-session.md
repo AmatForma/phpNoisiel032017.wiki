@@ -1,5 +1,5 @@
 Expérience user
-1. Une  session de formation doit avoir :
+Une  session de formation doit avoir :
 1. Une date de début et de fin
 1. Le lieu  d’inscription et de formation
 1. L’effectif minimum pour l’ouverture d’une action de formation
