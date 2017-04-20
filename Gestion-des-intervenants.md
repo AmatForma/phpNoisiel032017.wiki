@@ -1,7 +1,7 @@
 **Expérience User**
 * Chaque intervenant doit avoir une entrée nominative sur le site,
 * A chaque connection, ils doivent être identifiés comme intervenants,
-* Une fois connectées, ils ont une vue sur les formations qu’ils dispensent,
+* Une fois connectées, ils ont une vue sur les modules de formations qu’ils dispensent,
 * Ils doivent également voir la liste des cours déjà dispensés, et ceux à venir
 
 **En tant qu’admin, ils peuvent :**
