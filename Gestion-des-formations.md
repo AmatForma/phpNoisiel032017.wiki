@@ -7,6 +7,10 @@
          Si bien que l'admin peux gérer le contenu des formations
 
 
+***
+
+
+
 **tests fonctionnels**
 
 - Une formation doit être unique
