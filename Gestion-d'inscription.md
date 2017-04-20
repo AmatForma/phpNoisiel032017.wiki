@@ -1,6 +1,6 @@
 scénario d'utilisateur
 
-* En tant que personne, je peux inscrire à une session de formation.
+* En tant que personne, je peux inscrire.
 * Si bien que je peux choisir, inscrire et suivre les différents modules de formation
 
 Test fonctionnel :
